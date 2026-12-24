@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arcgis-online-mcp"
+version = "1.0.0"
+description = "ArcGIS Online MCP server using the Model Context Protocol"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.26,<2"
+]
+
+[tool.setuptools]
+py-modules = ["arcgis_online_mcp_server", "arcgis_online_worker"]

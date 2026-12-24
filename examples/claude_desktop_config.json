@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "arcgis-online-mcp": {
+      "command": "/absolute/path/to/arcgis-online-mcp/.venv/bin/python",
+      "args": [
+        "/absolute/path/to/arcgis-online-mcp/launch.py"
+      ],
+      "env": {
+        "GIS_MCP_ALLOW_WRITES": "0"
+      }
+    }
+  }
+}
